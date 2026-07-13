@@ -6,7 +6,7 @@ setup(
     packages=find_packages(),
     python_requires=">=3.11",
     install_requires=[
-        "streamlit==1.41.0",
+        "streamlit==1.54.0",
         "anthropic[bedrock,vertex]>=0.39.0",
         "jsonschema==4.22.0",
         "boto3>=1.28.57",
